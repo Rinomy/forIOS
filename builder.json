@@ -1,0 +1,18 @@
+{
+  "project": "ForIPA",
+  "platform": "ios",
+  "github": {
+    "owner": "Rinomy",
+    "repo": "forIOS"
+  },
+  "provider": "github",
+  "codemagic": {},
+  "bitrise": {},
+  "ios": {},
+  "flutter": {
+    "watch": {}
+  },
+  "reactNative": {},
+  "kmp": {},
+  "mobai": {}
+}
